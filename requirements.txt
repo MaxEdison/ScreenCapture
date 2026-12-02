@@ -1,6 +1,6 @@
-﻿mss>=9.0
+mss>=9.0
 aiohttp>=3.9
-pillow>=10.0
+pillow>=13.0.0
 qrcode>=7.4
 # Windows only: GPU (DXGI) capture for the lowest latency. Optional, falls back automatically.
 dxcam>=0.0.5; sys_platform == "win32"
